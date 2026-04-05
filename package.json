@@ -1,0 +1,22 @@
+{
+  "name": "dawnlit-resume-builder",
+  "version": "1.0.0",
+  "description": "Resume Builder for Dawnlit Education",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["resume", "builder", "dawnlit"],
+  "author": "Dawnlit Education",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "cors": "^2.8.5",
+    "docx": "^8.5.0",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0",
+    "form-data": "^4.0.0",
+    "razorpay": "^2.9.0"
+  }
+}
